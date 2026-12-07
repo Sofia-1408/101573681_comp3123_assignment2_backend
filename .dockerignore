@@ -1,0 +1,19 @@
+# Git
+.git
+# Dependencies
+node_modules
+frontend/
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+# Runtime files
+logs/
+uploads/
+# Generated files
+dist/
+coverage/
+# Miscellaneous
+*.log
+*.zip
+.DS_Store
